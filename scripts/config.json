@@ -1,0 +1,18 @@
+{
+  "telegram": {
+    "bot_token": "你的机器人Token（从 @BotFather 获取）",
+    "chat_id": "你的群组ID（运行 --get-chat-id 获取）"
+  },
+  "repos": [
+    "git@github.com:yourname/project-a.git",
+    "git@github.com:yourname/project-b.git"
+  ],
+  "branches": ["main", "master", "develop", "dev", "release"],
+  "members": [
+    {"name": "张三", "emails": ["zhangsan@example.com"]},
+    {"name": "李四", "emails": ["lisi@example.com", "lisi_work@example.com"]}
+  ],
+  "enable_review": true,
+  "interval_seconds": 1800,
+  "review_max_diff_lines": 500
+}
