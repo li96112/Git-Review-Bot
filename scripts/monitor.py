@@ -336,7 +336,10 @@ def run_once(config):
 
             for commit in reversed(commits):
                 member = match_member(commit["email"], members)
-                display = member or commit["author"]
+                if not member:
+                    log(f"    ⊘ 跳过非成员提交: {commit['author']} <{commit['email']}>")
+                    continue
+                display = member
                 log(f"    → {display}: {commit['message'][:60]}")
 
                 stat = get_commit_stat(repo_path, commit["sha"])
